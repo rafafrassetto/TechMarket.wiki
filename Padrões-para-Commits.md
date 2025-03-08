@@ -1,4 +1,3 @@
-
 - Feature:  `feat: Adiciona uma nova funcionalidade.`
 
 - Bugfix: `fix: Corrige um bug`
