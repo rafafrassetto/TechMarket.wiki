@@ -1,4 +1,4 @@
-## Padrões para Commits :
+##
 
 - Feature:  `feat: Adiciona uma nova funcionalidade.`
 
